@@ -30,7 +30,3 @@ npm run preview
 ```
 
 Hardware and flashing require a physical board and are not covered by the automated tests.
-
-## Deploy on Vercel
-
-Import the GitHub repository and choose the **Vite** framework preset. Use `npm run build` as the build command and `dist` as the output directory. No GitHub Actions workflow is required.
